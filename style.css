@@ -1,0 +1,170 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* পুরো স্ক্রিন সেন্টার */
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ইমেজ */
+.poster {
+  height: 240px;   /* h-60 এর সমান */
+  width: 160px;    /* w-40 এর সমান */
+  object-fit: cover;
+}
+
+/* টেক্সট */
+.text-box {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.title {
+  font-weight: 500;
+  font-size: 1.5rem; /* text-2xl */
+  border-bottom: 2px solid black;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 1.125rem; /* text-lg */
+  margin-top: 4px;
+}
+
+/* বাটন */
+.btn-box {
+  margin-top: 16px;
+}
+
+.next-btn {
+  padding: 8px 16px;
+  background-color: #3b82f6; /* blue-500 */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #2563eb; /* blue-600 */
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ব্যাকগ্রাউন্ড */
+body.bg {
+  background-color: #f3f4f6; /* Tailwind's bg-gray-100 */
+  font-family: sans-serif;
+}
+
+/* Gallery container */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  padding: 24px;
+  max-height: 100vh; /* অথবা px, যেমন 600px */
+  overflow-y: auto;  /* vertical scroll চালু হবে */
+}
+
+/* Gallery images */
+.gallery-item {
+  height: 240px;   /* h-60 */
+  width: 160px;    /* w-40 */
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Next button */
+.next-btn {
+  height: 40px;     /* h-10 */
+  width: 240px;     /* w-60 */
+  background-color: #3b82f6; /* blue-500 */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 0 16px;
+  margin: 8px 0;
+  transition: background 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #2563eb; /* blue-600 */
+}
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Body - centered flex */
+.body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6; /* Tailwind bg-gray-100 */
+}
+
+/* Container box */
+.container {
+  max-width: 480px;
+  text-align: center;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Description text */
+.description {
+  font-size: 1rem; /* text-lg */
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+/* Quote styling */
+.quote {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+/* Next button */
+.next-btn {
+  padding: 8px 24px;
+  background-color: #3b82f6; /* blue-500 */
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #2563eb; /* blue-600 */
+}
+
+
